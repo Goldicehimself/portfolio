@@ -35,7 +35,7 @@ export const projects = [
     liveUrl: "https://facilitypro-eight.vercel.app/",
     githubUrl: "https://github.com/Goldicehimself/facilitypro.git",
     image: "/facility-management/DASHBOARD.png",
-    videoUrl: "/facility-management/FacilityPro - Facility Management DEMO.mp4",
+    videoUrl: "https://youtu.be/Gu2qsG5KA4k",
     screenshots: [
       "/facility-management/LANDING PAGE.png",
       "/facility-management/DASHBOARD.png",
