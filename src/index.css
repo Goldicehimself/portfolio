@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-obsidian font-sans text-white antialiased;
+  background-image:
+    radial-gradient(circle at top, rgba(201, 164, 106, 0.1), transparent 24%),
+    linear-gradient(180deg, #090a0d 0%, #0d1016 100%);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(201, 164, 106, 0.4) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(201, 164, 106, 0.35);
+  border-radius: 999px;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-12;
+}
+
+.glass-panel {
+  @apply border border-white/10 bg-white/5 backdrop-blur-xl;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #f6e6ca 0%, #c9a46a 45%, #84a7a4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

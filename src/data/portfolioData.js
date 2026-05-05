@@ -1,0 +1,165 @@
+export const projects = [
+  {
+    id: 1,
+    name: "FacilityPro",
+    category: "Multi-Tenant Facility Management SaaS",
+    period: "2026",
+    role: "Full-Stack Developer",
+    stack: [
+      "React",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "MongoDB",
+      "Prisma",
+      "Redis",
+      "Cloudinary",
+    ],
+    features: [
+      "Asset tracking",
+      "Work order management",
+      "Vendor management",
+      "Role-based access control",
+    ],
+    overview:
+      "FacilityPro is a multi-tenant facility management SaaS platform for managing assets, vendors, maintenance work orders, users, and organization-specific facility operations.",
+    problem:
+      "Facility teams need a secure way to manage maintenance operations, asset records, service providers, and role-specific workflows across different organizations.",
+    solution:
+      "Designed and developed a full-stack SaaS application with REST APIs, authentication, role-based access control, work order creation and assignment, vendor records, asset tracking, and cloud media storage.",
+    impact:
+      "Deployed the production frontend on Vercel and backend infrastructure on Render, demonstrating practical full-stack development, SaaS architecture, and deployment experience.",
+    challenges:
+      "The main challenge was structuring multi-tenant access and role-based workflows so administrators, managers, and technicians could work with the right facility data securely.",
+    featured: true,
+    liveUrl: "https://facilitypro-eight.vercel.app/",
+    githubUrl: "https://github.com/Goldicehimself/facilitypro.git",
+    image: "/facility-management/DASHBOARD.png",
+    videoUrl: "/facility-management/FacilityPro - Facility Management DEMO.mp4",
+    screenshots: [
+      "/facility-management/LANDING PAGE.png",
+      "/facility-management/DASHBOARD.png",
+      "/facility-management/assetpage.png",
+      "/facility-management/assetpage1.png",
+      "/facility-management/workorder.png",
+    ],
+  },
+];
+
+export const caseStudyProjectId = 1;
+
+export const skillsByCategory = [
+  {
+    title: "Frontend",
+    label: "UI engineering",
+    skills: ["React.js", "JavaScript", "HTML5", "CSS3", "Responsive UI Design"],
+  },
+  {
+    title: "Backend",
+    label: "APIs and services",
+    skills: [
+      "Node.js",
+      "Express.js",
+      "REST API Development",
+      "Authentication",
+      "Authorization",
+      "API Security",
+    ],
+  },
+  {
+    title: "Database",
+    label: "Data modeling",
+    skills: ["PostgreSQL", "MongoDB", "Redis", "Prisma ORM", "Mongoose"],
+  },
+  {
+    title: "Cloud & Deployment",
+    label: "Production workflow",
+    skills: ["Vercel", "Render", "Cloudinary", "Environment Variables"],
+  },
+  {
+    title: "Tools",
+    label: "Delivery workflow",
+    skills: ["Git", "GitHub", "Postman", "VS Code", "Figma", "diagrams.net"],
+  },
+  {
+    title: "Architecture",
+    label: "System concepts",
+    skills: [
+      "Multi-Tenant SaaS",
+      "RBAC",
+      "API Validation",
+      "Scalable APIs",
+      "System Design",
+    ],
+  },
+];
+
+export const experienceItems = [
+  {
+    title: "Frontend & Backend Developer",
+    company: "IT Skill Center - Lagos, Nigeria",
+    period: "2025",
+    points: [
+      "Built responsive interfaces with React.js, HTML5, CSS3, interactive dashboards, and UI components following practical UI/UX patterns.",
+      "Built REST APIs with Node.js and Express.js, managed PostgreSQL, MongoDB, and Redis data stores, and implemented authentication, role-based access control, and secure endpoints.",
+      "Integrated Cloudinary for media storage and deployed full-stack work across Vercel and Render.",
+    ],
+  },
+  {
+    title: "FacilityPro Development",
+    company: "Multi-Tenant SaaS Project",
+    period: "2026",
+    points: [
+      "Developed FacilityPro, a deployed facility management SaaS with asset tracking, work order workflows, vendor management, authentication, and media uploads.",
+      "Gained practical experience in full-stack development, deployment, API security, and SaaS architecture.",
+    ],
+  },
+  {
+    title: "Software Development Training",
+    company: "IT Skill Center",
+    period: "Completed",
+    points: [
+      "Focused on full-stack web development, JavaScript programming, and web application development.",
+      "Continuing to deepen knowledge in advanced system design, distributed systems, and microservices architecture.",
+    ],
+  },
+];
+
+export const serviceItems = [
+  {
+    title: "Frontend Development",
+    description:
+      "Building responsive React interfaces with reusable components, clear layouts, and Tailwind CSS styling.",
+    icon: "FE",
+  },
+  {
+    title: "Backend API Development",
+    description:
+      "Creating Node.js and Express APIs for authentication, authorization, CRUD workflows, file uploads, and secure application data.",
+    icon: "BE",
+  },
+  {
+    title: "Database Integration",
+    description:
+      "Working with PostgreSQL, MongoDB, Redis, Prisma, and Mongoose to support real application workflows.",
+    icon: "DB",
+  },
+  {
+    title: "Full-Stack Integration",
+    description:
+      "Connecting frontend screens to backend services with practical API flows, loading states, and error handling.",
+    icon: "FS",
+  },
+  {
+    title: "Deployment Workflow",
+    description:
+      "Deploying frontend and backend projects with Vercel, Render, Cloudinary, environment variables, and production configuration.",
+    icon: "DP",
+  },
+  {
+    title: "Team Readiness",
+    description:
+      "Ready to support internship tasks across bug fixing, feature implementation, documentation, and learning from code reviews.",
+    icon: "TR",
+  },
+];
