@@ -20,9 +20,9 @@ export default function Navbar() {
           <a href="#home" className="flex items-center gap-3">
             <span className="flex h-11 w-11 overflow-hidden rounded-full border border-gold/30 bg-white/5">
               <img
-                src="/p/goldenimage.png"
+                src="/p/newpic-removebg-preview.png"
                 alt="Isioma Golden"
-                className="h-full w-full object-cover object-center"
+                className="h-full w-full object-contain object-center"
               />
             </span>
             <span>

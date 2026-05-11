@@ -1,6 +1,15 @@
 import Button from "../ui/Button";
 
-const techBadges = ["React", "Node.js", "Express", "PostgreSQL", "MongoDB", "Redis"];
+const techBadges = [
+  "Next.js",
+  "React",
+  "TypeScript",
+  "Node.js",
+  "Express",
+  "MongoDB",
+  "PostgreSQL",
+  "Tailwind",
+];
 
 export default function HeroSection() {
   return (
@@ -52,11 +61,11 @@ export default function HeroSection() {
               <p className="text-xs uppercase tracking-[0.28em] text-gold">Current Focus</p>
               <p className="mt-3 font-display text-2xl text-white">Full-Stack Apps</p>
             </div>
-            <div className="mb-5 overflow-hidden rounded-[36px] border border-white/10 bg-white/5 shadow-card">
+            <div className="mb-5 overflow-hidden rounded-[36px] border border-white/10 bg-[#10141b] shadow-card">
               <img
-                src="/p/goldenimage.png"
+                src="/p/newpic-removebg-preview.png"
                 alt="Isioma Golden"
-                className="h-[360px] w-full object-cover object-center sm:h-[420px]"
+                className="h-[360px] w-full object-contain object-center sm:h-[420px]"
               />
             </div>
             <div className="overflow-hidden rounded-[36px] border border-white/10 bg-gradient-to-br from-[#141821] to-[#0a0d12] p-6 shadow-glow">
@@ -106,9 +115,9 @@ export default function HeroSection() {
             </div>
             <div className="glass-panel absolute -bottom-8 right-4 max-w-[240px] rounded-[28px] p-5 sm:right-0">
               <p className="text-xs uppercase tracking-[0.3em] text-mist/65">Latest Build</p>
-              <p className="mt-3 font-display text-3xl text-white">FacilityPro</p>
+              <p className="mt-3 font-display text-3xl text-white">DataWatch NG</p>
               <p className="mt-3 text-sm leading-7 text-white/60">
-                Full-stack facility platform with asset tracking, role-based access, and maintenance workflows.
+                Full-stack telecom monitoring app with usage analytics, fraud alerts, and WhatsApp support.
               </p>
             </div>
           </div>

@@ -44,6 +44,50 @@ export const projects = [
       "/facility-management/workorder.png",
     ],
   },
+  {
+    id: 2,
+    name: "DataWatch NG",
+    category: "Telecom Data Monitoring Platform",
+    period: "2026",
+    role: "Full-Stack Developer",
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "React Query",
+      "Zustand",
+      "Axios",
+      "Twilio/Sendchamp OTP",
+    ],
+    features: [
+      "Mobile data usage analytics",
+      "Fraud alert detection",
+      "OTP and PIN authentication",
+      "WhatsApp assistant support",
+    ],
+    overview:
+      "DataWatch NG is a deployed full-stack telecom monitoring app that helps Nigerian users track mobile data usage, detect hidden subscriptions, receive fraud alerts, and get AI-style support through web and WhatsApp channels.",
+    problem:
+      "Nigerian mobile users need clearer visibility into data usage, hidden subscriptions, suspicious charges, and unusual background activity across their mobile plans.",
+    solution:
+      "Built a full-stack monitoring platform with phone-number authentication, Nigerian network detection, OTP verification, PIN login, signed sessions, usage analytics, fraud detection, assistant chat, settings, demo mode, and WhatsApp webhook support.",
+    impact:
+      "Deployed a mobile-first product that combines data usage dashboards, subscription spend tracking, fraud timelines, contextual alerts, and AI-style assistance in English and Pidgin.",
+    challenges:
+      "The main challenge was modeling realistic telecom usage behavior and alert logic while keeping authentication, fraud analysis, assistant responses, and persistent frontend state simple for mobile users.",
+    featured: true,
+    liveUrl: "https://datawatch-ng.vercel.app/",
+    image: "/datawatch-ng/datawatchdb.png",
+    screenshots: [
+      "/datawatch-ng/datawatch-ng.vercel.app_dashboard.png",
+      "/datawatch-ng/datawatchdb.png",
+    ],
+  },
 ];
 
 export const caseStudyProjectId = 1;
@@ -52,7 +96,16 @@ export const skillsByCategory = [
   {
     title: "Frontend",
     label: "UI engineering",
-    skills: ["React.js", "JavaScript", "HTML5", "CSS3", "Responsive UI Design"],
+    skills: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Responsive UI Design",
+    ],
   },
   {
     title: "Backend",
@@ -64,6 +117,8 @@ export const skillsByCategory = [
       "Authentication",
       "Authorization",
       "API Security",
+      "Webhook Integration",
+      "OTP Verification",
     ],
   },
   {
@@ -79,7 +134,15 @@ export const skillsByCategory = [
   {
     title: "Tools",
     label: "Delivery workflow",
-    skills: ["Git", "GitHub", "Postman", "VS Code", "Figma", "diagrams.net"],
+    skills: [
+      "Git",
+      "GitHub",
+      "Postman",
+      "VS Code",
+      "Figma",
+      "diagrams.net",
+      "Axios",
+    ],
   },
   {
     title: "Architecture",
@@ -87,9 +150,12 @@ export const skillsByCategory = [
     skills: [
       "Multi-Tenant SaaS",
       "RBAC",
+      "React Query",
+      "Zustand",
       "API Validation",
       "Scalable APIs",
       "System Design",
+      "WhatsApp Messaging",
     ],
   },
 ];

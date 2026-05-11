@@ -7,12 +7,12 @@ export default function FeaturedProjectsSection({ projects, onSelectProject }) {
       <div className="section-shell">
         <div className="mb-12 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
-            eyebrow="Project"
-            title="A deployed full-stack build with real application structure."
-            description="This project shows frontend implementation, backend API work, database integration, media uploads, role-based access, and production deployment."
+            eyebrow="Projects"
+            title="Deployed full-stack builds with real application structure."
+            description="These projects show frontend implementation, backend API work, database integration, authentication, analytics, integrations, and production deployment."
           />
           <p className="max-w-md text-sm uppercase tracking-[0.24em] text-white/45">
-            Live on Vercel with backend services deployed separately.
+            Live products with production frontend and backend workflows.
           </p>
         </div>
 

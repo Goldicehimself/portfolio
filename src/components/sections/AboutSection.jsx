@@ -8,11 +8,11 @@ export default function AboutSection() {
           <div className="relative">
             <div className="absolute inset-0 rounded-[36px] bg-gradient-to-br from-gold/20 via-transparent to-teal/20 blur-3xl" />
             <div className="relative min-h-[520px] rounded-[36px] border border-white/10 bg-gradient-to-br from-[#151a23] to-[#0c0f15] p-8 shadow-card">
-              <div className="mb-6 overflow-hidden rounded-[28px] border border-white/10 bg-white/5">
+              <div className="mb-6 overflow-hidden rounded-[28px] border border-white/10 bg-[#10141b]">
                 <img
-                  src="/p/goldenimage.png"
+                  src="/p/newpic-removebg-preview.png"
                   alt="Isioma Golden"
-                  className="h-72 w-full object-cover object-center"
+                  className="h-72 w-full object-contain object-center"
                 />
               </div>
               <div className="rounded-[28px] border border-white/10 bg-black/25 p-6">
