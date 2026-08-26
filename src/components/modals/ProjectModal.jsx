@@ -9,8 +9,8 @@ export default function ProjectModal({
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 p-4 backdrop-blur-md">
-      <div className="relative max-h-[92vh] w-full max-w-6xl overflow-hidden rounded-[32px] border border-white/10 bg-carbon shadow-glow">
+    <div onMouseDown={(event) => event.target === event.currentTarget && onClose()} className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-3 backdrop-blur-md sm:p-4">
+      <div role="dialog" aria-modal="true" aria-labelledby="project-modal-title" className="relative max-h-[94vh] w-full max-w-6xl animate-[fade-in_.25s_ease-out] overflow-hidden rounded-[24px] border border-white/10 bg-carbon shadow-glow sm:rounded-[32px]">
         <button
           type="button"
           onClick={onClose}
@@ -31,7 +31,7 @@ export default function ProjectModal({
 
           <div className="p-8 sm:p-10">
             <p className="text-xs uppercase tracking-[0.3em] text-gold">{project.category}</p>
-            <h3 className="mt-4 font-display text-4xl text-white sm:text-5xl">
+            <h3 id="project-modal-title" className="mt-4 font-display text-4xl text-white sm:text-5xl">
               {project.name}
             </h3>
             <div className="mt-5 flex flex-wrap gap-3 text-sm text-white/58">

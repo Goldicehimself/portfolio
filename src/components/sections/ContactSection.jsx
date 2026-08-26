@@ -2,11 +2,26 @@ import Button from "../ui/Button";
 import SectionHeading from "../ui/SectionHeading";
 
 const socialLinks = [
-  { label: "GitHub", href: "https://github.com/Goldicehimself", icon: "GH" },
-  { label: "LinkedIn", href: "https://linkedin.com/in/golden-isioma", icon: "IN" },
+  {
+    label: "GitHub",
+    href: "https://github.com/Goldicehimself",
+    icon: "GH",
+    newTab: true,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://linkedin.com/in/golden-isioma",
+    icon: "IN",
+    newTab: true,
+  },
   { label: "Email", href: "mailto:isiomagolden18@gmail.com", icon: "@" },
   { label: "Phone", href: "tel:+2349071943572", icon: "PH" },
-  { label: "Resume", href: "/Golden-cv/Cv_R.pdf", icon: "CV" },
+  {
+    label: "Resume",
+    href: "/Golden-cv/Isioma-Golden-CV-Updated.pdf",
+    icon: "CV",
+    newTab: true,
+  },
 ];
 
 export default function ContactSection() {
@@ -14,7 +29,7 @@ export default function ContactSection() {
     <section id="contact" className="py-20 sm:py-28">
       <div className="section-shell">
         <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
-          <div className="glass-panel rounded-[36px] p-8 sm:p-10">
+          <div data-reveal className="glass-panel rounded-[30px] p-6 sm:rounded-[36px] sm:p-10">
             <SectionHeading
               eyebrow="Contact"
               title="Open to internship opportunities."
@@ -26,6 +41,8 @@ export default function ContactSection() {
                 <a
                   key={link.label}
                   href={link.href}
+                  target={link.newTab ? "_blank" : undefined}
+                  rel={link.newTab ? "noreferrer" : undefined}
                   className="flex items-center justify-between rounded-[22px] border border-white/10 bg-black/20 px-5 py-4 text-sm uppercase tracking-[0.2em] text-white/72 transition hover:border-gold/40 hover:text-white"
                 >
                   <span className="flex items-center gap-3">
@@ -40,7 +57,7 @@ export default function ContactSection() {
             </div>
           </div>
 
-          <div className="rounded-[36px] border border-white/10 bg-gradient-to-br from-white/8 to-white/[0.03] p-8 shadow-card sm:p-10">
+          <div data-reveal style={{ "--reveal-delay": "120ms" }} className="rounded-[30px] border border-white/10 bg-gradient-to-br from-white/8 to-white/[0.03] p-6 shadow-card sm:rounded-[36px] sm:p-10">
             <form
               className="space-y-5"
               action="mailto:isiomagolden18@gmail.com"
@@ -56,7 +73,8 @@ export default function ContactSection() {
                   name="name"
                   type="text"
                   placeholder="Your name"
-                  className="w-full rounded-[20px] border border-white/10 bg-black/25 px-5 py-4 text-white placeholder:text-white/30 focus:border-gold/50 focus:outline-none"
+                  required
+                  className="w-full rounded-[20px] border border-white/10 bg-black/25 px-5 py-4 text-white transition placeholder:text-white/30 focus:border-gold/50 focus:bg-black/35 focus:outline-none focus:ring-4 focus:ring-gold/5"
                 />
               </div>
               <div>
@@ -68,7 +86,8 @@ export default function ContactSection() {
                   name="email"
                   type="email"
                   placeholder="you@example.com"
-                  className="w-full rounded-[20px] border border-white/10 bg-black/25 px-5 py-4 text-white placeholder:text-white/30 focus:border-gold/50 focus:outline-none"
+                  required
+                  className="w-full rounded-[20px] border border-white/10 bg-black/25 px-5 py-4 text-white transition placeholder:text-white/30 focus:border-gold/50 focus:bg-black/35 focus:outline-none focus:ring-4 focus:ring-gold/5"
                 />
               </div>
               <div>
@@ -80,7 +99,8 @@ export default function ContactSection() {
                   name="message"
                   rows="6"
                   placeholder="Tell me about the internship role or opportunity."
-                  className="w-full rounded-[20px] border border-white/10 bg-black/25 px-5 py-4 text-white placeholder:text-white/30 focus:border-gold/50 focus:outline-none"
+                  required
+                  className="w-full rounded-[20px] border border-white/10 bg-black/25 px-5 py-4 text-white transition placeholder:text-white/30 focus:border-gold/50 focus:bg-black/35 focus:outline-none focus:ring-4 focus:ring-gold/5"
                 />
               </div>
 
@@ -88,7 +108,7 @@ export default function ContactSection() {
                 <p className="max-w-md text-sm leading-7 text-white/55">
                   Typical response time: within 1 to 2 business days.
                 </p>
-                <Button>Send Inquiry</Button>
+                <Button type="submit">Send Inquiry</Button>
               </div>
             </form>
           </div>

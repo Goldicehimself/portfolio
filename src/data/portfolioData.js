@@ -1,5 +1,42 @@
 export const projects = [
   {
+    id: 3,
+    name: "DUAL CORE HQ",
+    category: "Product & Talent Studio Platform",
+    period: "2026",
+    role: "Frontend & Backend Developer",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "Supabase",
+      "PostgreSQL",
+      "Brevo",
+      "SEO",
+    ],
+    features: [
+      "Responsive multi-page frontend",
+      "Admin dashboard",
+      "Automated email communication",
+      "Technical SEO and domain configuration",
+    ],
+    overview:
+      "DUAL CORE HQ is a production platform that helps founders and teams shape and build digital products while connecting talented people with opportunities to contribute and grow.",
+    problem:
+      "The studio needed one credible digital platform to explain its services, attract project enquiries, support talent and opportunity applications, and manage incoming activity behind the scenes.",
+    solution:
+      "Built the responsive frontend in Next.js and TypeScript, developed Node.js and Express.js backend workflows with Supabase and PostgreSQL, created the administration dashboard, and integrated Brevo for reliable application and enquiry email communication.",
+    impact:
+      "Delivered and launched a polished public platform that supports DUAL CORE HQ's service, talent, venture, and opportunity funnels, with production domain routing and search-ready metadata across the experience.",
+    challenges:
+      "The work combined a content-rich public experience with operational workflows. I connected application data to an admin interface, coordinated transactional email delivery and routing, and configured canonical, Open Graph, Twitter, robots, domain, and indexing details for a consistent launch.",
+    featured: true,
+    liveUrl: "https://www.dualcorehq.com/",
+    image: "/dualcore/hero-team.jpg",
+    screenshots: ["/dualcore/hero-team.jpg"],
+  },
+  {
     id: 1,
     name: "FacilityPro",
     category: "Multi-Tenant Facility Management SaaS",
@@ -119,17 +156,33 @@ export const skillsByCategory = [
       "API Security",
       "Webhook Integration",
       "OTP Verification",
+      "Brevo Email Integration",
     ],
   },
   {
     title: "Database",
     label: "Data modeling",
-    skills: ["PostgreSQL", "MongoDB", "Redis", "Prisma ORM", "Mongoose"],
+    skills: [
+      "PostgreSQL",
+      "Supabase",
+      "MongoDB",
+      "Redis",
+      "Prisma ORM",
+      "Mongoose",
+    ],
   },
   {
     title: "Cloud & Deployment",
     label: "Production workflow",
-    skills: ["Vercel", "Render", "Cloudinary", "Environment Variables"],
+    skills: [
+      "Vercel",
+      "Render",
+      "Cloudinary",
+      "Domain & DNS Configuration",
+      "Email Routing",
+      "Technical SEO",
+      "Environment Variables",
+    ],
   },
   {
     title: "Tools",

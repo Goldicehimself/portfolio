@@ -5,9 +5,9 @@ export default function AboutSection() {
     <section id="about" className="py-20 sm:py-28">
       <div className="section-shell">
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
-          <div className="relative">
+          <div data-reveal="scale" className="relative">
             <div className="absolute inset-0 rounded-[36px] bg-gradient-to-br from-gold/20 via-transparent to-teal/20 blur-3xl" />
-            <div className="relative min-h-[520px] rounded-[36px] border border-white/10 bg-gradient-to-br from-[#151a23] to-[#0c0f15] p-8 shadow-card">
+            <div className="relative rounded-[30px] border border-white/10 bg-gradient-to-br from-[#151a23] to-[#0c0f15] p-5 shadow-card sm:min-h-[520px] sm:rounded-[36px] sm:p-8">
               <div className="mb-6 overflow-hidden rounded-[28px] border border-white/10 bg-[#10141b]">
                 <img
                   src="/p/newpic-removebg-preview.png"
@@ -45,7 +45,7 @@ export default function AboutSection() {
             </div>
           </div>
 
-          <div className="glass-panel rounded-[36px] p-8 sm:p-10 lg:p-12">
+          <div data-reveal style={{ "--reveal-delay": "120ms" }} className="glass-panel rounded-[30px] p-6 sm:rounded-[36px] sm:p-10 lg:p-12">
             <SectionHeading
               eyebrow="About"
               title="Full-stack software engineer focused on scalable web applications and SaaS systems."

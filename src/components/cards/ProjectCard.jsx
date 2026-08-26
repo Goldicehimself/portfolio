@@ -1,13 +1,13 @@
 export default function ProjectCard({ project, onSelectProject }) {
   return (
-    <article className="group overflow-hidden rounded-[30px] border border-white/10 bg-white/5 shadow-card transition duration-300 hover:-translate-y-1">
+    <article data-reveal="scale" className="surface-card group overflow-hidden rounded-[30px] border border-white/10 bg-white/5 shadow-card transition duration-500 hover:-translate-y-2 hover:border-gold/25 hover:shadow-glow">
       <div className="relative overflow-hidden">
         <img
           src={project.image}
           alt={`${project.name} dashboard preview`}
-          className="h-64 w-full object-cover transition duration-700 group-hover:scale-105"
+          className="h-56 w-full object-cover transition duration-700 group-hover:scale-105 sm:h-64"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent transition duration-500 group-hover:from-black/70" />
         <div className="absolute left-5 top-5 rounded-full border border-white/10 bg-black/35 px-3 py-1 text-xs uppercase tracking-[0.18em] text-mist/80 backdrop-blur">
           {project.category}
         </div>

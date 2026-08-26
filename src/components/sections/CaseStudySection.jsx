@@ -5,7 +5,7 @@ export default function CaseStudySection({ project, onOpenPreview }) {
   return (
     <section className="py-20 sm:py-28">
       <div className="section-shell">
-        <div className="overflow-hidden rounded-[36px] border border-white/10 bg-gradient-to-br from-white/8 to-white/[0.03] shadow-card">
+        <div data-reveal="scale" className="surface-card overflow-hidden rounded-[30px] border border-white/10 bg-gradient-to-br from-white/8 to-white/[0.03] shadow-card sm:rounded-[36px]">
           <div className="grid gap-0 lg:grid-cols-[1.1fr_0.9fr]">
             <div className="p-8 sm:p-10 lg:p-12">
               <SectionHeading

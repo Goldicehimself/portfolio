@@ -14,7 +14,8 @@ export default function SkillsSection({ skillsByCategory }) {
           {skillsByCategory.map((group) => (
             <article
               key={group.title}
-              className="glass-panel rounded-[28px] p-6 transition duration-300 hover:-translate-y-1 sm:p-8"
+              data-reveal
+              className="surface-card glass-panel rounded-[28px] p-6 transition duration-500 hover:-translate-y-2 hover:border-gold/25 hover:shadow-glow sm:p-8"
             >
               <p className="text-xs uppercase tracking-[0.28em] text-gold">{group.label}</p>
               <h3 className="mt-4 font-display text-3xl text-white">{group.title}</h3>

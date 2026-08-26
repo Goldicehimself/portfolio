@@ -20,6 +20,7 @@ import {
 
 export default function App() {
   const [selectedProject, setSelectedProject] = useState(null);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   const featuredProjects = useMemo(
     () => projects.filter((project) => project.featured),
@@ -30,6 +31,36 @@ export default function App() {
     () => projects.find((project) => project.id === caseStudyProjectId),
     [],
   );
+
+  useEffect(() => {
+    const revealItems = document.querySelectorAll("[data-reveal]");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px" },
+    );
+
+    revealItems.forEach((item) => observer.observe(item));
+
+    const updateProgress = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      setScrollProgress(scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0);
+    };
+
+    updateProgress();
+    window.addEventListener("scroll", updateProgress, { passive: true });
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", updateProgress);
+    };
+  }, []);
 
   useEffect(() => {
     if (!selectedProject) {
@@ -53,6 +84,12 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-obsidian text-white">
+      <div className="fixed inset-x-0 top-0 z-[60] h-0.5 bg-white/5">
+        <span
+          className="block h-full origin-left bg-gradient-to-r from-gold via-[#f5d7a5] to-teal transition-transform duration-150"
+          style={{ transform: `scaleX(${scrollProgress / 100})` }}
+        />
+      </div>
       <Navbar />
       <main>
         <HeroSection />

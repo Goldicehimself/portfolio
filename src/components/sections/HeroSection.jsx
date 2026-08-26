@@ -15,18 +15,18 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-hero-grid pb-16 pt-10 sm:pb-24 lg:pb-28 lg:pt-16"
+      className="relative overflow-hidden bg-hero-grid pb-20 pt-8 sm:pb-24 sm:pt-12 lg:min-h-[calc(100vh-84px)] lg:pb-28 lg:pt-16"
     >
-      <div className="absolute left-1/2 top-28 h-64 w-64 -translate-x-1/2 rounded-full bg-gold/12 blur-[120px]" />
-      <div className="absolute right-10 top-1/3 h-40 w-40 rounded-full bg-teal/10 blur-[100px]" />
+      <div className="animate-pulse-soft absolute left-1/2 top-28 h-64 w-64 -translate-x-1/2 rounded-full bg-gold/12 blur-[120px]" />
+      <div className="animate-pulse-soft absolute right-10 top-1/3 h-40 w-40 rounded-full bg-teal/10 blur-[100px] [animation-delay:1.5s]" />
 
       <div className="section-shell grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
-        <div className="max-w-2xl">
+        <div data-reveal className="max-w-2xl">
           <p className="mb-5 text-xs font-semibold uppercase tracking-[0.38em] text-gold">
             Software Engineer / Full-Stack Developer
           </p>
-          <h1 className="font-display text-5xl leading-[0.96] text-white sm:text-6xl lg:text-8xl">
-            I build scalable web applications and SaaS platforms.
+          <h1 className="text-balance font-display text-[2.7rem] leading-[0.98] text-white min-[380px]:text-5xl sm:text-6xl lg:text-7xl xl:text-[5.25rem]">
+            I build scalable web applications and <span className="text-gradient">SaaS platforms.</span>
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-8 text-white/70 sm:text-xl">
             Isioma Golden is a Lagos-based full-stack developer experienced in
@@ -55,9 +55,9 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <div className="relative">
+        <div data-reveal="scale" style={{ "--reveal-delay": "160ms" }} className="relative">
           <div className="relative mx-auto max-w-[640px]">
-            <div className="glass-panel absolute -left-6 top-8 hidden w-40 rounded-[28px] p-4 sm:block">
+            <div className="glass-panel animate-float-soft absolute -left-6 top-8 z-10 hidden w-40 rounded-[28px] p-4 sm:block">
               <p className="text-xs uppercase tracking-[0.28em] text-gold">Current Focus</p>
               <p className="mt-3 font-display text-2xl text-white">Full-Stack Apps</p>
             </div>
@@ -65,7 +65,7 @@ export default function HeroSection() {
               <img
                 src="/p/newpic-removebg-preview.png"
                 alt="Isioma Golden"
-                className="h-[360px] w-full object-contain object-center sm:h-[420px]"
+                className="h-[300px] w-full object-contain object-center transition duration-700 hover:scale-[1.025] sm:h-[420px]"
               />
             </div>
             <div className="overflow-hidden rounded-[36px] border border-white/10 bg-gradient-to-br from-[#141821] to-[#0a0d12] p-6 shadow-glow">
@@ -113,7 +113,7 @@ export default function HeroSection() {
                 </div>
               </div>
             </div>
-            <div className="glass-panel absolute -bottom-8 right-4 max-w-[240px] rounded-[28px] p-5 sm:right-0">
+            <div className="glass-panel animate-float-soft relative z-10 -mt-5 ml-auto max-w-[260px] rounded-[24px] p-5 sm:absolute sm:-bottom-8 sm:right-0 sm:mt-0 sm:rounded-[28px] [animation-delay:1.2s]">
               <p className="text-xs uppercase tracking-[0.3em] text-mist/65">Latest Build</p>
               <p className="mt-3 font-display text-3xl text-white">DataWatch NG</p>
               <p className="mt-3 text-sm leading-7 text-white/60">
