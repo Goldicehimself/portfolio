@@ -18,7 +18,7 @@ const socialLinks = [
   { label: "Phone", href: "tel:+2349071943572", icon: "PH" },
   {
     label: "Resume",
-    href: "/Golden-cv/Isioma-Golden-CV-Updated.pdf",
+    href: "/resume",
     icon: "CV",
     newTab: true,
   },

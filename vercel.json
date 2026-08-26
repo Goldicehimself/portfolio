@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/resume",
+      "destination": "/Golden-cv/Isioma-Golden-CV.pdf",
+      "permanent": false
+    }
+  ]
+}
