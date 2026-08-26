@@ -4,7 +4,7 @@ export default function AboutSection() {
   return (
     <section id="about" className="py-20 sm:py-28">
       <div className="section-shell">
-        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+        <div className="grid min-w-0 gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-center">
           <div data-reveal="scale" className="relative">
             <div className="absolute inset-0 rounded-[36px] bg-gradient-to-br from-gold/20 via-transparent to-teal/20 blur-3xl" />
             <div className="relative rounded-[30px] border border-white/10 bg-gradient-to-br from-[#151a23] to-[#0c0f15] p-5 shadow-card sm:min-h-[520px] sm:rounded-[36px] sm:p-8">

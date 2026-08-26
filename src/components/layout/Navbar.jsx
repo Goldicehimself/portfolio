@@ -24,8 +24,8 @@ export default function Navbar() {
   return (
     <header className={`sticky top-0 z-40 transition-all duration-300 ${scrolled ? "border-b border-white/10 bg-obsidian/85 shadow-[0_10px_40px_rgba(0,0,0,.25)] backdrop-blur-2xl" : "border-b border-transparent bg-obsidian/40 backdrop-blur-md"}`}>
       <div className="section-shell">
-        <nav className={`flex items-center justify-between transition-all duration-300 ${scrolled ? "py-3" : "py-4"}`}>
-          <a href="#home" className="flex items-center gap-3">
+        <nav className={`flex w-full min-w-0 items-center justify-between gap-3 overflow-hidden transition-all duration-300 ${scrolled ? "py-3" : "py-4"}`}>
+          <a href="#home" className="flex min-w-0 flex-1 items-center gap-3 overflow-hidden">
             <span className="flex h-11 w-11 overflow-hidden rounded-full border border-gold/30 bg-white/5">
               <img
                 src="/p/newpic-removebg-preview.png"
@@ -33,11 +33,11 @@ export default function Navbar() {
                 className="h-full w-full object-contain object-center"
               />
             </span>
-            <span>
-              <span className="block font-display text-xl tracking-[0.08em] text-white">
+            <span className="min-w-0">
+              <span className="block truncate font-display text-lg tracking-[0.05em] text-white min-[380px]:text-xl min-[380px]:tracking-[0.08em]">
                 Isioma Golden
               </span>
-              <span className="text-xs uppercase tracking-[0.32em] text-white/45">
+              <span className="block truncate text-[10px] uppercase tracking-[0.22em] text-white/45 min-[380px]:text-xs min-[380px]:tracking-[0.28em]">
                 Software Engineer
               </span>
             </span>
@@ -63,7 +63,7 @@ export default function Navbar() {
             aria-label="Toggle navigation menu"
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white lg:hidden"
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white lg:hidden"
             onClick={() => setMenuOpen((current) => !current)}
           >
             <span className="relative h-5 w-5">

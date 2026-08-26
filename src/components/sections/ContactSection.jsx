@@ -28,7 +28,7 @@ export default function ContactSection() {
   return (
     <section id="contact" className="py-20 sm:py-28">
       <div className="section-shell">
-        <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+        <div className="grid min-w-0 gap-8 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
           <div data-reveal className="glass-panel rounded-[30px] p-6 sm:rounded-[36px] sm:p-10">
             <SectionHeading
               eyebrow="Contact"
